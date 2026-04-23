@@ -1,9 +1,8 @@
 import Card from "../Card/Card";
-import "./Main.css";
 
 function Main({ cards }) {
   return (
-    <main className="main">
+    <div className="flex flex-wrap justify-center gap-6 p-6 bg-gray-100">
       {cards.map((card) => (
         <Card
           key={card.id}
@@ -12,7 +11,7 @@ function Main({ cards }) {
           image={card.image}
         />
       ))}
-    </main>
+    </div>
   );
 }
 
